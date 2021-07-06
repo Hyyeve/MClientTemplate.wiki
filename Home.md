@@ -20,7 +20,7 @@ To start, you will want to download the latest release, and unzip the entire fol
 
 To change the name of your mod, you should exit your IDE, rename both the folder and .sln files to the new name you want, then re-open your IDE, and rename the project itself there. All names need to match correctly otherwise Duck Game won't be able to load the mod. (In Rider, you right click on the project in the Explorer tab, and go to Edit -> Rename. In Visual Studio, right click on the project in the Solution Explorer tab, and go to Rename). In order to make sure the new info shows up correctly in-game as well, you should go to the AssemblyInfo class (in src/Properties), and change the Title, Company, and Description there.
 
-All systems in src/MClient/Core are required for the template to function, however, you can freely delete the other systems from src/MClient without causing any errors or issues, if you do not need them. Note that some systems are dependent on each other - for a full list of systems and their dependencies, see the Included Systems page.
+All systems in src/MClient/Core are required for the template to function, however, you can freely delete the other systems from src/MClient without causing any errors or issues, if you do not need them. Note that some systems are dependent on each other - for a full list of currently included systems and their dependencies, see the [Systems Overview](https://github.com/Drakeyn/MClientTemplate/wiki/Systems-Overview) page.
 
 Full documentation for using the systems is included in src/MTemplate. It's recommended that you look through all of it, but the core one you need to understand to get started writing code is the Event System. (src/MTemplate/EventSystemDemo/MEventSystemDemo)
 
